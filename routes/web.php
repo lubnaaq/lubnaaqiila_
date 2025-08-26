@@ -11,8 +11,8 @@ Route::get('/', function () {
 // Halaman About
 Route::get('/about', function () {
     return view('pages.about', [
-        'nama'=> 'Satrya Pramudya',
-        'absen'=> 43,
+        'nama'=> 'lubna aqila salsabil',
+        'absen'=> 21,
         'kelas'=> '12 RPL',
     ]);
 });

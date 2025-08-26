@@ -3,10 +3,18 @@
 @section('content')
 <div class="container mt-4">
     <h1 class="mb-3">Daftar Produk</h1>
+<style>
+  .alert-purple-light {
+    background-color: #E6E6FA; /* Lavender (ungu muda) */
+    color: #4B0082;            /* Ungu tua untuk teks */
+    border-color: #D8BFD8;     /* Warna ungu pastel */
+  }
+</style>
 
-    <div class="alert alert-info" role="alert">
-        NAMA: SATRYA Pramudya, 
-        ABSEN: 43, 
+    <div class="alert alert-purple-light" role="alert">
+
+        NAMA: lubna aqila, 
+        ABSEN: 21, 
         KELAS: 12 RPL 1
     </div>
 
